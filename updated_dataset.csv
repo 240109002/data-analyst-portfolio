@@ -1,0 +1,503 @@
+customer_id,age,gender,city,category,product,price,quantity,discount_percent,rating,purchase_date,payment_method,total_amount,discount_amount,final_amount,spending_level,month,day_of_week,age_group
+1,55,Male,Astana,Clothing,Blouse,26500.0,1.0,20,3.1,2026-06-10,Halyk QR,26500.0,5300.0,21200.0,Medium,6,Wednesday,55+
+2,19,Male,Shymkent,Clothing,Sweater,32000.0,2.0,15,3.1,2026-01-01,Cash,64000.0,9600.0,54400.0,High,1,Thursday,18-24
+3,50,Male,Astana,Clothing,Jeans,36500.0,2.0,10,3.1,2026-07-15,Bank Card,73000.0,7300.0,65700.0,High,7,Wednesday,45-54
+4,21,Male,Shymkent,Footwear,Sandals,45000.0,2.0,25,3.5,2026-07-09,Kaspi QR,90000.0,22500.0,67500.0,High,7,Thursday,18-24
+5,45,Male,Shymkent,Clothing,Blouse,24500.0,1.0,0,2.7,2026-04-11,Halyk QR,24500.0,0.0,24500.0,Medium,4,Saturday,45-54
+6,46,Male,Karaganda,Footwear,Sneakers,10000.0,2.0,20,2.9,2026-03-04,Bank Card,20000.0,4000.0,16000.0,Medium,3,Wednesday,45-54
+7,63,Male,Astana,Clothing,Shirt,42500.0,4.0,25,3.2,2026-03-27,Cash,170000.0,42500.0,127500.0,High,3,Friday,55+
+8,27,Male,Atyrau,Clothing,Shorts,17000.0,2.0,10,3.2,2026-01-21,Halyk QR,34000.0,3400.0,30600.0,High,1,Wednesday,25-34
+9,26,Male,Almaty,Outerwear,Coat,48500.0,1.0,20,2.6,2026-04-28,Halyk QR,48500.0,9700.0,38800.0,High,4,Tuesday,25-34
+10,57,Male,Astana,Accessories,Handbag,15500.0,2.0,5,4.8,2026-05-20,Halyk QR,31000.0,1550.0,29450.0,Medium,5,Wednesday,55+
+11,53,Male,Karaganda,Footwear,Shoes,17000.0,2.0,15,4.1,2026-08-16,Cash,34000.0,5100.0,28900.0,Medium,8,Sunday,45-54
+12,30,Male,Almaty,Clothing,Shorts,34000.0,2.0,25,4.9,2026-07-17,Bank Card,68000.0,17000.0,51000.0,High,7,Friday,25-34
+13,61,Male,Almaty,Outerwear,Coat,36000.0,3.0,5,4.5,2026-06-02,Kaspi QR,108000.0,5400.0,102600.0,High,6,Tuesday,55+
+14,65,Male,Atyrau,Clothing,Dress,25500.0,3.0,10,4.7,2026-03-08,Kaspi QR,76500.0,7650.0,68850.0,High,3,Sunday,55+
+15,64,Male,Almaty,Outerwear,Coat,26500.0,1.0,10,4.7,2026-07-09,Halyk QR,26500.0,2650.0,23850.0,Medium,7,Thursday,55+
+16,64,Male,Almaty,Clothing,Skirt,40500.0,1.0,15,2.8,2026-06-01,Cash,40500.0,6075.0,34425.0,High,6,Monday,55+
+17,25,Male,Karaganda,Accessories,Sunglasses,18000.0,1.0,25,4.1,2026-08-06,Halyk QR,18000.0,4500.0,13500.0,Medium,8,Thursday,25-34
+18,53,Male,Shymkent,Clothing,Dress,30000.0,3.0,5,4.7,2026-07-16,Kaspi QR,90000.0,4500.0,85500.0,High,7,Thursday,45-54
+19,52,Male,Atyrau,Clothing,Sweater,24000.0,3.0,10,4.6,2026-04-06,Halyk QR,72000.0,7200.0,64800.0,High,4,Monday,45-54
+20,66,Male,Aktobe,Clothing,Pants,45000.0,1.0,25,3.3,2026-04-24,Cash,45000.0,11250.0,33750.0,High,4,Friday,55+
+21,21,Male,Astana,Clothing,Pants,25500.0,1.0,25,2.8,2026-06-14,Cash,25500.0,6375.0,19125.0,Medium,6,Sunday,18-24
+22,31,Male,Shymkent,Clothing,Pants,31000.0,4.0,25,4.1,2026-08-19,Bank Card,124000.0,31000.0,93000.0,High,8,Wednesday,25-34
+23,56,Male,Aktobe,Clothing,Pants,18500.0,4.0,15,3.2,2026-08-11,Halyk QR,74000.0,11100.0,62900.0,High,8,Tuesday,55+
+24,31,Male,Karaganda,Clothing,Pants,44000.0,3.0,5,4.4,2026-04-21,Halyk QR,132000.0,6600.0,125400.0,High,4,Tuesday,25-34
+25,18,Male,Aktobe,Outerwear,Jacket,11000.0,3.0,15,2.9,2026-08-02,Kaspi QR,33000.0,4950.0,28050.0,Medium,8,Sunday,18-24
+26,18,Male,Astana,Clothing,Hoodie,12500.0,1.0,5,3.6,2026-03-08,Kaspi QR,12500.0,625.0,11875.0,Medium,3,Sunday,18-24
+27,38,Male,Karaganda,Accessories,Jewelry,10000.0,3.0,10,3.6,2026-05-01,Bank Card,30000.0,3000.0,27000.0,Medium,5,Friday,35-44
+28,56,Male,Atyrau,Clothing,Shorts,28000.0,2.0,20,5.0,2026-02-19,Halyk QR,56000.0,11200.0,44800.0,High,2,Thursday,55+
+29,54,Male,Almaty,Accessories,Handbag,47000.0,2.0,15,4.4,2026-08-04,Kaspi QR,94000.0,14100.0,79900.0,High,8,Tuesday,45-54
+30,31,Male,Atyrau,Clothing,Dress,24000.0,2.0,10,4.1,2026-08-18,Kaspi QR,48000.0,4800.0,43200.0,High,8,Tuesday,25-34
+31,57,Male,Aktobe,Accessories,Jewelry,15500.0,3.0,15,4.7,2026-05-12,Kaspi QR,46500.0,6975.0,39525.0,High,5,Tuesday,55+
+32,33,Male,Karaganda,Clothing,Dress,39500.0,2.0,25,4.7,2026-05-17,Cash,79000.0,19750.0,59250.0,High,5,Sunday,25-34
+33,36,Male,Aktobe,Outerwear,Jacket,33500.0,1.0,10,4.9,2026-01-18,Kaspi QR,33500.0,3350.0,30150.0,High,1,Sunday,35-44
+34,54,Male,Aktobe,Clothing,Pants,19000.0,1.0,25,3.3,2026-02-12,Halyk QR,19000.0,4750.0,14250.0,Medium,2,Thursday,45-54
+35,36,Male,Karaganda,Clothing,T-shirt,45500.0,1.0,15,4.6,2026-02-17,Kaspi QR,45500.0,6825.0,38675.0,High,2,Tuesday,35-44
+36,54,Male,Astana,Clothing,Blouse,16500.0,2.0,10,4.0,2026-07-15,Bank Card,33000.0,3300.0,29700.0,Medium,7,Wednesday,45-54
+37,35,Male,Shymkent,Clothing,T-shirt,34500.0,2.0,20,4.6,2026-05-10,Halyk QR,69000.0,13800.0,55200.0,High,5,Sunday,35-44
+38,35,Male,Aktobe,Clothing,Jeans,22500.0,2.0,15,2.8,2026-07-25,Halyk QR,45000.0,6750.0,38250.0,High,7,Saturday,35-44
+39,29,Male,Atyrau,Clothing,Dress,18500.0,4.0,15,3.7,2026-06-18,Halyk QR,74000.0,11100.0,62900.0,High,6,Thursday,25-34
+40,70,Male,Shymkent,Clothing,Pants,30000.0,2.0,10,4.2,2026-03-19,Kaspi QR,60000.0,6000.0,54000.0,High,3,Thursday,55+
+41,69,Male,Almaty,Accessories,Handbag,38000.0,5.0,15,4.6,2026-04-21,Bank Card,190000.0,28500.0,161500.0,High,4,Tuesday,55+
+42,67,Male,Astana,Accessories,Scarf,19500.0,1.0,10,4.5,2026-08-25,Bank Card,19500.0,1950.0,17550.0,Medium,8,Tuesday,55+
+43,20,Male,Aktobe,Outerwear,Coat,50000.0,1.0,20,4.1,2026-06-24,Kaspi QR,50000.0,10000.0,40000.0,High,6,Wednesday,18-24
+44,25,Male,Atyrau,Accessories,Scarf,34500.0,2.0,10,3.7,2026-07-28,Bank Card,69000.0,6900.0,62100.0,High,7,Tuesday,25-34
+45,39,Male,Karaganda,Accessories,Hat,26500.0,1.0,0,4.6,2026-02-08,Cash,26500.0,0.0,26500.0,Medium,2,Sunday,35-44
+46,50,Male,Aktobe,Clothing,Socks,10500.0,2.0,20,2.9,2026-06-16,Kaspi QR,21000.0,4200.0,16800.0,Medium,6,Tuesday,45-54
+47,57,Male,Aktobe,Clothing,Shirt,21500.0,3.0,0,2.9,2026-01-04,Cash,64500.0,0.0,64500.0,High,1,Sunday,55+
+48,55,Male,Aktobe,Accessories,Jewelry,30000.0,3.0,5,4.5,2026-01-13,Halyk QR,90000.0,4500.0,85500.0,High,1,Tuesday,55+
+49,42,Male,Atyrau,Clothing,Shirt,27500.0,2.0,5,2.7,2026-05-06,Cash,55000.0,2750.0,52250.0,High,5,Wednesday,35-44
+50,68,Male,Astana,Clothing,Hoodie,15000.0,1.0,25,4.6,2026-02-24,Halyk QR,15000.0,3750.0,11250.0,Medium,2,Tuesday,55+
+51,49,Male,Astana,Clothing,Blouse,14000.0,4.0,25,3.7,2026-01-06,Halyk QR,56000.0,14000.0,42000.0,High,1,Tuesday,45-54
+52,59,Male,Aktobe,Clothing,Skirt,29500.0,1.0,5,4.7,2026-04-13,Halyk QR,29500.0,1475.0,28025.0,Medium,4,Monday,55+
+53,42,Male,Karaganda,Clothing,T-shirt,10000.0,4.0,20,2.6,2026-06-22,Kaspi QR,40000.0,8000.0,32000.0,High,6,Monday,35-44
+54,29,Male,Astana,Clothing,Skirt,12000.0,4.0,10,3.9,2026-03-16,Halyk QR,48000.0,4800.0,43200.0,High,3,Monday,25-34
+55,47,Male,Karaganda,Outerwear,Coat,47000.0,4.0,25,4.2,2026-03-13,Halyk QR,188000.0,47000.0,141000.0,High,3,Friday,45-54
+56,40,Male,Shymkent,Outerwear,Jacket,14000.0,1.0,5,3.0,2026-01-21,Halyk QR,14000.0,700.0,13300.0,Medium,1,Wednesday,35-44
+57,41,Male,Karaganda,Accessories,Backpack,36500.0,1.0,25,4.7,2026-08-20,Kaspi QR,36500.0,9125.0,27375.0,Medium,8,Thursday,35-44
+58,21,Male,Astana,Outerwear,Coat,32000.0,1.0,10,4.4,2026-05-04,Cash,32000.0,3200.0,28800.0,Medium,5,Monday,18-24
+59,69,Male,Aktobe,Clothing,Hoodie,27000.0,3.0,10,4.2,2026-04-27,Cash,81000.0,8100.0,72900.0,High,4,Monday,55+
+60,63,Male,Almaty,Accessories,Belt,39500.0,4.0,5,4.6,2026-07-10,Cash,158000.0,7900.0,150100.0,High,7,Friday,55+
+61,50,Male,Atyrau,Clothing,Sweater,18500.0,1.0,25,4.0,2026-05-14,Bank Card,18500.0,4625.0,13875.0,Medium,5,Thursday,45-54
+62,55,Male,Karaganda,Accessories,Scarf,34000.0,1.0,5,4.7,2026-04-08,Kaspi QR,34000.0,1700.0,32300.0,High,4,Wednesday,55+
+63,30,Male,Atyrau,Footwear,Sneakers,10500.0,3.0,20,3.8,2026-06-10,Halyk QR,31500.0,6300.0,25200.0,Medium,6,Wednesday,25-34
+64,33,Male,Shymkent,Accessories,Sunglasses,39500.0,3.0,0,2.7,2026-02-28,Kaspi QR,118500.0,0.0,118500.0,High,2,Saturday,25-34
+65,65,Male,Astana,Footwear,Boots,41500.0,4.0,10,4.8,2026-06-25,Halyk QR,166000.0,16600.0,149400.0,High,6,Thursday,55+
+66,65,Male,Astana,Accessories,Backpack,18000.0,1.0,0,4.8,2026-03-10,Halyk QR,18000.0,0.0,18000.0,Medium,3,Tuesday,55+
+67,31,Male,Karaganda,Clothing,Blouse,47000.0,2.0,15,4.7,2026-05-07,Cash,94000.0,14100.0,79900.0,High,5,Thursday,25-34
+68,45,Male,Shymkent,Outerwear,Coat,16500.0,2.0,0,4.4,2026-06-04,Halyk QR,33000.0,0.0,33000.0,High,6,Thursday,45-54
+69,57,Male,Atyrau,Accessories,Handbag,23000.0,1.0,15,3.9,2026-08-15,Cash,23000.0,3450.0,19550.0,Medium,8,Saturday,55+
+70,48,Male,Karaganda,Accessories,Belt,35000.0,3.0,20,4.4,2026-03-21,Bank Card,105000.0,21000.0,84000.0,High,3,Saturday,45-54
+71,22,Male,Shymkent,Accessories,Belt,14500.0,2.0,5,4.2,2026-05-05,Kaspi QR,29000.0,1450.0,27550.0,Medium,5,Tuesday,18-24
+72,36,Male,Atyrau,Clothing,Dress,24000.0,1.0,25,2.9,2026-03-22,Kaspi QR,24000.0,6000.0,18000.0,Medium,3,Sunday,35-44
+73,18,Male,Karaganda,Clothing,Dress,13000.0,2.0,10,2.9,2026-05-11,Bank Card,26000.0,2600.0,23400.0,Medium,5,Monday,18-24
+74,48,Male,Shymkent,Clothing,Pants,42500.0,2.0,20,2.7,2026-06-02,Halyk QR,85000.0,17000.0,68000.0,High,6,Tuesday,45-54
+75,49,Male,Aktobe,Accessories,Gloves,29000.0,4.0,25,4.5,2026-05-13,Bank Card,116000.0,29000.0,87000.0,High,5,Wednesday,45-54
+76,64,Male,Atyrau,Accessories,Scarf,42500.0,3.0,15,2.7,2026-04-04,Bank Card,127500.0,19125.0,108375.0,High,4,Saturday,55+
+77,50,Male,Almaty,Accessories,Hat,21500.0,1.0,0,4.2,2026-05-01,Kaspi QR,21500.0,0.0,21500.0,Medium,5,Friday,45-54
+78,22,Male,Karaganda,Clothing,Dress,26500.0,1.0,10,3.3,2026-02-27,Cash,26500.0,2650.0,23850.0,Medium,2,Friday,18-24
+79,50,Male,Astana,Clothing,Skirt,45500.0,1.0,20,4.7,2026-08-07,Halyk QR,45500.0,9100.0,36400.0,High,8,Friday,45-54
+80,38,Male,Atyrau,Outerwear,Jacket,48000.0,3.0,10,2.6,2026-07-19,Kaspi QR,144000.0,14400.0,129600.0,High,7,Sunday,35-44
+81,19,Male,Astana,Footwear,Sandals,36000.0,1.0,15,3.3,2026-03-23,Bank Card,36000.0,5400.0,30600.0,High,3,Monday,18-24
+82,67,Male,Shymkent,Footwear,Shoes,48000.0,2.0,10,2.6,2026-02-01,Kaspi QR,96000.0,9600.0,86400.0,High,2,Sunday,55+
+83,19,Male,Astana,Clothing,Pants,14000.0,1.0,25,4.0,2026-07-24,Kaspi QR,14000.0,3500.0,10500.0,Medium,7,Friday,18-24
+84,36,Male,Almaty,Clothing,Dress,20000.0,2.0,25,4.1,2026-08-29,Kaspi QR,40000.0,10000.0,30000.0,Medium,8,Saturday,35-44
+85,52,Male,Atyrau,Outerwear,Coat,16000.0,1.0,0,4.4,2026-06-05,Cash,16000.0,0.0,16000.0,Medium,6,Friday,45-54
+86,53,Male,Shymkent,Accessories,Sunglasses,47500.0,4.0,5,4.5,2026-08-06,Cash,190000.0,9500.0,180500.0,High,8,Thursday,45-54
+87,24,Male,Shymkent,Clothing,Hoodie,20500.0,1.0,25,3.7,2026-07-10,Cash,20500.0,5125.0,15375.0,Medium,7,Friday,18-24
+88,52,Male,Astana,Footwear,Shoes,26500.0,2.0,5,3.7,2026-07-02,Cash,53000.0,2650.0,50350.0,High,7,Thursday,45-54
+89,33,Male,Atyrau,Clothing,T-shirt,23500.0,1.0,15,3.5,2026-08-24,Cash,23500.0,3525.0,19975.0,Medium,8,Monday,25-34
+90,47,Male,Aktobe,Outerwear,Jacket,41500.0,1.0,5,3.6,2026-04-29,Bank Card,41500.0,2075.0,39425.0,High,4,Wednesday,45-54
+91,25,Male,Astana,Accessories,Hat,24000.0,3.0,0,2.9,2026-06-05,Kaspi QR,72000.0,0.0,72000.0,High,6,Friday,25-34
+92,44,Male,Astana,Accessories,Scarf,49500.0,1.0,0,4.6,2026-08-01,Halyk QR,49500.0,0.0,49500.0,High,8,Saturday,35-44
+93,61,Male,Atyrau,Outerwear,Jacket,43500.0,1.0,0,4.4,2026-05-09,Cash,43500.0,0.0,43500.0,High,5,Saturday,55+
+94,37,Male,Astana,Clothing,Sweater,31000.0,5.0,20,4.5,2026-08-27,Kaspi QR,155000.0,31000.0,124000.0,High,8,Thursday,35-44
+95,58,Male,Astana,Clothing,Skirt,38000.0,1.0,5,4.6,2026-02-04,Cash,38000.0,1900.0,36100.0,High,2,Wednesday,55+
+96,37,Male,Shymkent,Footwear,Sneakers,50000.0,2.0,20,3.8,2026-07-30,Bank Card,100000.0,20000.0,80000.0,High,7,Thursday,35-44
+97,32,Male,Almaty,Accessories,Gloves,36500.0,2.0,15,3.6,2026-07-11,Halyk QR,73000.0,10950.0,62050.0,High,7,Saturday,25-34
+98,21,Male,Astana,Footwear,Shoes,46000.0,1.0,20,4.8,2026-02-17,Kaspi QR,46000.0,9200.0,36800.0,High,2,Tuesday,18-24
+99,20,Male,Aktobe,Clothing,Jeans,33500.0,1.0,10,2.6,2026-07-20,Halyk QR,33500.0,3350.0,30150.0,High,7,Monday,18-24
+100,26,Male,Atyrau,Clothing,Hoodie,20000.0,1.0,20,3.7,2026-03-13,Kaspi QR,20000.0,4000.0,16000.0,Medium,3,Friday,25-34
+101,62,Male,Aktobe,Accessories,Sunglasses,49000.0,1.0,0,2.7,2026-01-29,Kaspi QR,49000.0,0.0,49000.0,High,1,Thursday,55+
+102,27,Male,Almaty,Outerwear,Coat,30000.0,2.0,10,4.6,2026-07-02,Bank Card,60000.0,6000.0,54000.0,High,7,Thursday,25-34
+103,51,Male,Atyrau,Clothing,Socks,33500.0,2.0,0,4.8,2026-02-03,Halyk QR,67000.0,0.0,67000.0,High,2,Tuesday,45-54
+104,54,Male,Almaty,Footwear,Boots,44500.0,1.0,5,4.0,2026-07-04,Kaspi QR,44500.0,2225.0,42275.0,High,7,Saturday,45-54
+105,55,Male,Astana,Accessories,Sunglasses,12000.0,4.0,0,4.4,2026-07-25,Halyk QR,48000.0,0.0,48000.0,High,7,Saturday,55+
+106,69,Male,Shymkent,Accessories,Backpack,48000.0,5.0,25,3.6,2026-01-19,Kaspi QR,240000.0,60000.0,180000.0,High,1,Monday,55+
+107,64,Male,Astana,Outerwear,Jacket,17500.0,4.0,20,3.7,2026-06-14,Cash,70000.0,14000.0,56000.0,High,6,Sunday,55+
+108,28,Male,Astana,Footwear,Sneakers,33500.0,1.0,25,3.1,2026-03-27,Cash,33500.0,8375.0,25125.0,Medium,3,Friday,25-34
+109,70,Male,Shymkent,Clothing,Socks,39500.0,5.0,10,3.4,2026-04-21,Bank Card,197500.0,19750.0,177750.0,High,4,Tuesday,55+
+110,58,Male,Karaganda,Clothing,T-shirt,42500.0,1.0,15,2.6,2026-07-11,Halyk QR,42500.0,6375.0,36125.0,High,7,Saturday,55+
+111,56,Male,Karaganda,Accessories,Backpack,13000.0,3.0,15,4.0,2026-03-04,Halyk QR,39000.0,5850.0,33150.0,High,3,Wednesday,55+
+112,26,Male,Aktobe,Accessories,Belt,37500.0,1.0,15,5.0,2026-06-24,Bank Card,37500.0,5625.0,31875.0,High,6,Wednesday,25-34
+113,37,Male,Karaganda,Accessories,Gloves,32500.0,1.0,20,4.3,2026-05-25,Halyk QR,32500.0,6500.0,26000.0,Medium,5,Monday,35-44
+114,44,Male,Astana,Accessories,Hat,27000.0,1.0,15,3.1,2026-07-05,Halyk QR,27000.0,4050.0,22950.0,Medium,7,Sunday,35-44
+115,70,Male,Almaty,Outerwear,Coat,47500.0,5.0,20,3.7,2026-03-16,Bank Card,237500.0,47500.0,190000.0,High,3,Monday,55+
+116,53,Male,Shymkent,Clothing,Skirt,47000.0,2.0,10,3.8,2026-03-01,Kaspi QR,94000.0,9400.0,84600.0,High,3,Sunday,45-54
+117,55,Male,Karaganda,Footwear,Shoes,43000.0,1.0,15,3.4,2026-05-19,Bank Card,43000.0,6450.0,36550.0,High,5,Tuesday,55+
+118,50,Male,Aktobe,Footwear,Sandals,16000.0,2.0,5,4.6,2026-08-03,Halyk QR,32000.0,1600.0,30400.0,High,8,Monday,45-54
+119,50,Male,Almaty,Clothing,Sweater,22500.0,1.0,0,4.8,2026-01-01,Halyk QR,22500.0,0.0,22500.0,Medium,1,Thursday,45-54
+120,38,Male,Almaty,Outerwear,Coat,38000.0,1.0,5,4.3,2026-01-01,Halyk QR,38000.0,1900.0,36100.0,High,1,Thursday,35-44
+121,64,Male,Atyrau,Accessories,Hat,42000.0,2.0,0,4.0,2026-04-12,Kaspi QR,84000.0,0.0,84000.0,High,4,Sunday,55+
+122,19,Male,Atyrau,Clothing,Shorts,36000.0,1.0,0,4.2,2026-05-05,Kaspi QR,36000.0,0.0,36000.0,High,5,Tuesday,18-24
+123,40,Male,Aktobe,Accessories,Backpack,20000.0,2.0,15,4.8,2026-07-16,Bank Card,40000.0,6000.0,34000.0,High,7,Thursday,35-44
+124,57,Male,Aktobe,Clothing,Sweater,44500.0,2.0,20,3.1,2026-04-29,Kaspi QR,89000.0,17800.0,71200.0,High,4,Wednesday,55+
+125,44,Male,Almaty,Clothing,Sweater,43000.0,1.0,20,3.1,2026-02-10,Bank Card,43000.0,8600.0,34400.0,High,2,Tuesday,35-44
+126,49,Male,Karaganda,Clothing,Shorts,27000.0,2.0,25,3.6,2026-06-18,Halyk QR,54000.0,13500.0,40500.0,High,6,Thursday,45-54
+127,43,Male,Shymkent,Clothing,Shorts,18000.0,1.0,20,3.9,2026-05-12,Halyk QR,18000.0,3600.0,14400.0,Medium,5,Tuesday,35-44
+128,24,Male,Astana,Clothing,Sweater,44500.0,2.0,15,4.8,2026-08-01,Cash,89000.0,13350.0,75650.0,High,8,Saturday,18-24
+129,20,Male,Karaganda,Accessories,Scarf,16000.0,1.0,20,4.7,2026-04-23,Kaspi QR,16000.0,3200.0,12800.0,Medium,4,Thursday,18-24
+130,24,Male,Shymkent,Clothing,Dress,33500.0,1.0,20,4.2,2026-02-20,Bank Card,33500.0,6700.0,26800.0,Medium,2,Friday,18-24
+131,44,Male,Atyrau,Accessories,Scarf,19500.0,1.0,25,3.7,2026-03-27,Kaspi QR,19500.0,4875.0,14625.0,Medium,3,Friday,35-44
+132,28,Male,Karaganda,Clothing,Skirt,14500.0,2.0,0,3.9,2026-02-24,Halyk QR,29000.0,0.0,29000.0,Medium,2,Tuesday,25-34
+133,30,Male,Aktobe,Accessories,Backpack,29000.0,1.0,15,4.7,2026-03-29,Kaspi QR,29000.0,4350.0,24650.0,Medium,3,Sunday,25-34
+134,52,Male,Atyrau,Clothing,Sweater,32500.0,1.0,15,2.5,2026-08-30,Bank Card,32500.0,4875.0,27625.0,Medium,8,Sunday,45-54
+135,43,Male,Atyrau,Accessories,Hat,47000.0,2.0,5,4.9,2026-01-27,Cash,94000.0,4700.0,89300.0,High,1,Tuesday,35-44
+136,43,Male,Astana,Footwear,Sandals,40500.0,3.0,20,4.1,2026-04-23,Halyk QR,121500.0,24300.0,97200.0,High,4,Thursday,35-44
+137,39,Male,Karaganda,Clothing,Blouse,43000.0,5.0,5,3.3,2026-03-19,Cash,215000.0,10750.0,204250.0,High,3,Thursday,35-44
+138,68,Male,Aktobe,Footwear,Sneakers,21500.0,2.0,5,4.7,2026-05-05,Bank Card,43000.0,2150.0,40850.0,High,5,Tuesday,55+
+139,68,Male,Almaty,Clothing,Skirt,14500.0,2.0,20,4.4,2026-04-05,Kaspi QR,29000.0,5800.0,23200.0,Medium,4,Sunday,55+
+140,49,Male,Aktobe,Outerwear,Coat,47500.0,1.0,20,3.8,2026-08-22,Cash,47500.0,9500.0,38000.0,High,8,Saturday,45-54
+141,63,Male,Almaty,Clothing,Shirt,14000.0,1.0,5,3.9,2026-01-01,Cash,14000.0,700.0,13300.0,Medium,1,Thursday,55+
+142,56,Male,Astana,Accessories,Gloves,23000.0,2.0,0,4.9,2026-03-05,Kaspi QR,46000.0,0.0,46000.0,High,3,Thursday,55+
+143,37,Male,Karaganda,Outerwear,Jacket,29000.0,2.0,10,3.1,2026-05-10,Halyk QR,58000.0,5800.0,52200.0,High,5,Sunday,35-44
+144,30,Male,Shymkent,Outerwear,Coat,24000.0,2.0,5,2.7,2026-02-04,Cash,48000.0,2400.0,45600.0,High,2,Wednesday,25-34
+145,19,Male,Almaty,Footwear,Shoes,21500.0,1.0,25,3.2,2026-06-27,Halyk QR,21500.0,5375.0,16125.0,Medium,6,Saturday,18-24
+146,24,Male,Karaganda,Accessories,Jewelry,47500.0,1.0,0,4.5,2026-08-09,Halyk QR,47500.0,0.0,47500.0,High,8,Sunday,18-24
+147,52,Male,Karaganda,Clothing,Skirt,15000.0,3.0,20,4.0,2026-06-30,Halyk QR,45000.0,9000.0,36000.0,High,6,Tuesday,45-54
+148,63,Male,Shymkent,Footwear,Shoes,32000.0,1.0,15,3.5,2026-06-25,Cash,32000.0,4800.0,27200.0,Medium,6,Thursday,55+
+149,37,Male,Atyrau,Accessories,Gloves,45000.0,1.0,0,2.6,2026-06-23,Bank Card,45000.0,0.0,45000.0,High,6,Tuesday,35-44
+150,38,Male,Astana,Clothing,Pants,38000.0,4.0,20,3.2,2026-03-03,Kaspi QR,152000.0,30400.0,121600.0,High,3,Tuesday,35-44
+151,35,Male,Aktobe,Footwear,Boots,48000.0,1.0,5,4.9,2026-06-04,Kaspi QR,48000.0,2400.0,45600.0,High,6,Thursday,35-44
+152,28,Male,Almaty,Accessories,Sunglasses,23500.0,3.0,20,4.5,2026-06-19,Cash,70500.0,14100.0,56400.0,High,6,Friday,25-34
+153,30,Male,Aktobe,Clothing,Shirt,42500.0,1.0,25,4.3,2026-03-13,Bank Card,42500.0,10625.0,31875.0,High,3,Friday,25-34
+154,69,Male,Karaganda,Clothing,Hoodie,27500.0,2.0,10,3.2,2026-07-15,Halyk QR,55000.0,5500.0,49500.0,High,7,Wednesday,55+
+155,41,Male,Atyrau,Clothing,Dress,49000.0,3.0,0,3.6,2026-03-09,Bank Card,147000.0,0.0,147000.0,High,3,Monday,35-44
+156,63,Male,Karaganda,Clothing,Socks,38500.0,1.0,15,4.3,2026-07-07,Halyk QR,38500.0,5775.0,32725.0,High,7,Tuesday,55+
+157,35,Male,Atyrau,Clothing,Shorts,13000.0,1.0,20,4.0,2026-06-21,Bank Card,13000.0,2600.0,10400.0,Medium,6,Sunday,35-44
+158,36,Male,Shymkent,Accessories,Hat,34000.0,2.0,25,3.0,2026-03-09,Bank Card,68000.0,17000.0,51000.0,High,3,Monday,35-44
+159,25,Male,Karaganda,Clothing,Shirt,36500.0,2.0,25,4.1,2026-04-28,Cash,73000.0,18250.0,54750.0,High,4,Tuesday,25-34
+160,58,Male,Aktobe,Accessories,Gloves,13500.0,2.0,25,3.8,2026-01-25,Halyk QR,27000.0,6750.0,20250.0,Medium,1,Sunday,55+
+161,27,Male,Shymkent,Accessories,Gloves,11500.0,4.0,25,3.7,2026-08-24,Bank Card,46000.0,11500.0,34500.0,High,8,Monday,25-34
+162,65,Male,Karaganda,Accessories,Backpack,24500.0,3.0,15,3.0,2026-01-16,Cash,73500.0,11025.0,62475.0,High,1,Friday,55+
+163,54,Male,Karaganda,Accessories,Sunglasses,37000.0,4.0,25,3.0,2026-02-20,Kaspi QR,148000.0,37000.0,111000.0,High,2,Friday,45-54
+164,54,Male,Shymkent,Clothing,Skirt,33500.0,2.0,5,3.4,2026-06-22,Halyk QR,67000.0,3350.0,63650.0,High,6,Monday,45-54
+165,59,Male,Karaganda,Accessories,Handbag,32500.0,1.0,25,2.6,2026-07-09,Kaspi QR,32500.0,8125.0,24375.0,Medium,7,Thursday,55+
+166,42,Male,Shymkent,Accessories,Handbag,30000.0,3.0,0,2.8,2026-03-23,Bank Card,90000.0,0.0,90000.0,High,3,Monday,35-44
+167,46,Male,Astana,Footwear,Sneakers,15500.0,1.0,10,4.0,2026-04-06,Halyk QR,15500.0,1550.0,13950.0,Medium,4,Monday,45-54
+168,33,Male,Karaganda,Accessories,Gloves,13500.0,5.0,5,4.0,2026-06-06,Halyk QR,67500.0,3375.0,64125.0,High,6,Saturday,25-34
+169,34,Male,Aktobe,Footwear,Shoes,40000.0,1.0,0,3.0,2026-04-05,Kaspi QR,40000.0,0.0,40000.0,High,4,Sunday,25-34
+170,27,Male,Aktobe,Outerwear,Jacket,15000.0,2.0,10,3.3,2026-01-09,Bank Card,30000.0,3000.0,27000.0,Medium,1,Friday,25-34
+171,52,Male,Astana,Clothing,Shirt,12500.0,3.0,5,2.6,2026-05-15,Cash,37500.0,1875.0,35625.0,High,5,Friday,45-54
+172,29,Male,Astana,Clothing,Shorts,17500.0,1.0,10,3.6,2026-01-10,Kaspi QR,17500.0,1750.0,15750.0,Medium,1,Saturday,25-34
+173,54,Male,Almaty,Accessories,Jewelry,33500.0,1.0,20,3.9,2026-06-07,Kaspi QR,33500.0,6700.0,26800.0,Medium,6,Sunday,45-54
+174,25,Male,Atyrau,Accessories,Hat,23000.0,1.0,15,3.4,2026-04-17,Halyk QR,23000.0,3450.0,19550.0,Medium,4,Friday,25-34
+175,41,Male,Karaganda,Footwear,Shoes,17500.0,2.0,15,3.5,2026-02-05,Cash,35000.0,5250.0,29750.0,Medium,2,Thursday,35-44
+176,53,Male,Shymkent,Outerwear,Coat,43000.0,1.0,15,2.8,2026-01-30,Halyk QR,43000.0,6450.0,36550.0,High,1,Friday,45-54
+177,53,Male,Atyrau,Accessories,Backpack,40500.0,4.0,10,2.7,2026-08-04,Halyk QR,162000.0,16200.0,145800.0,High,8,Tuesday,45-54
+178,21,Male,Almaty,Clothing,Hoodie,21000.0,1.0,20,3.7,2026-01-15,Cash,21000.0,4200.0,16800.0,Medium,1,Thursday,18-24
+179,61,Male,Almaty,Clothing,Skirt,21500.0,2.0,20,4.3,2026-01-09,Cash,43000.0,8600.0,34400.0,High,1,Friday,55+
+180,64,Male,Karaganda,Footwear,Boots,15500.0,5.0,5,4.9,2026-08-22,Bank Card,77500.0,3875.0,73625.0,High,8,Saturday,55+
+181,51,Male,Aktobe,Footwear,Sandals,40500.0,4.0,15,3.3,2026-08-01,Kaspi QR,162000.0,24300.0,137700.0,High,8,Saturday,45-54
+182,32,Male,Atyrau,Clothing,Pants,30500.0,1.0,5,4.7,2026-01-07,Cash,30500.0,1525.0,28975.0,Medium,1,Wednesday,25-34
+183,38,Male,Astana,Accessories,Gloves,48000.0,2.0,5,2.8,2026-06-29,Bank Card,96000.0,4800.0,91200.0,High,6,Monday,35-44
+184,58,Male,Karaganda,Clothing,Skirt,14500.0,2.0,25,3.6,2026-02-05,Cash,29000.0,7250.0,21750.0,Medium,2,Thursday,55+
+185,32,Male,Atyrau,Footwear,Sneakers,16500.0,5.0,15,3.0,2026-05-11,Bank Card,82500.0,12375.0,70125.0,High,5,Monday,25-34
+186,46,Male,Karaganda,Clothing,T-shirt,16000.0,2.0,20,4.5,2026-04-10,Halyk QR,32000.0,6400.0,25600.0,Medium,4,Friday,45-54
+187,39,Male,Astana,Accessories,Backpack,28000.0,5.0,15,2.9,2026-03-19,Halyk QR,140000.0,21000.0,119000.0,High,3,Thursday,35-44
+188,19,Male,Shymkent,Footwear,Shoes,47000.0,1.0,0,3.3,2026-08-13,Halyk QR,47000.0,0.0,47000.0,High,8,Thursday,18-24
+189,50,Male,Atyrau,Clothing,Hoodie,26500.0,1.0,10,3.1,2026-01-27,Cash,26500.0,2650.0,23850.0,Medium,1,Tuesday,45-54
+190,36,Male,Shymkent,Clothing,Blouse,41000.0,2.0,25,4.4,2026-06-11,Bank Card,82000.0,20500.0,61500.0,High,6,Thursday,35-44
+191,65,Male,Shymkent,Outerwear,Coat,35000.0,3.0,20,3.0,2026-03-03,Bank Card,105000.0,21000.0,84000.0,High,3,Tuesday,55+
+192,64,Male,Karaganda,Accessories,Hat,38000.0,1.0,0,3.9,2026-07-31,Halyk QR,38000.0,0.0,38000.0,High,7,Friday,55+
+193,46,Male,Atyrau,Footwear,Shoes,14500.0,1.0,0,2.9,2026-01-31,Cash,14500.0,0.0,14500.0,Medium,1,Saturday,45-54
+194,36,Male,Astana,Accessories,Belt,50000.0,2.0,10,3.0,2026-05-26,Kaspi QR,100000.0,10000.0,90000.0,High,5,Tuesday,35-44
+195,51,Male,Almaty,Accessories,Backpack,47000.0,3.0,0,3.1,2026-07-23,Cash,141000.0,0.0,141000.0,High,7,Thursday,45-54
+196,51,Male,Aktobe,Outerwear,Jacket,12500.0,5.0,10,4.3,2026-03-31,Cash,62500.0,6250.0,56250.0,High,3,Tuesday,45-54
+197,38,Male,Atyrau,Footwear,Boots,44000.0,2.0,0,3.9,2026-02-19,Kaspi QR,88000.0,0.0,88000.0,High,2,Thursday,35-44
+198,59,Male,Almaty,Accessories,Scarf,39000.0,2.0,5,3.2,2026-01-07,Halyk QR,78000.0,3900.0,74100.0,High,1,Wednesday,55+
+199,57,Male,Karaganda,Accessories,Jewelry,22500.0,2.0,10,4.8,2026-02-12,Halyk QR,45000.0,4500.0,40500.0,High,2,Thursday,55+
+200,54,Male,Atyrau,Accessories,Hat,36500.0,2.0,0,3.8,2026-01-25,Bank Card,73000.0,0.0,73000.0,High,1,Sunday,45-54
+201,25,Male,Astana,Clothing,Dress,30500.0,3.0,20,3.3,2026-07-08,Halyk QR,91500.0,18300.0,73200.0,High,7,Wednesday,25-34
+202,69,Male,Karaganda,Clothing,Blouse,11000.0,2.0,10,4.3,2026-01-26,Halyk QR,22000.0,2200.0,19800.0,Medium,1,Monday,55+
+203,57,Male,Karaganda,Accessories,Hat,19000.0,2.0,20,2.7,2026-05-31,Cash,38000.0,7600.0,30400.0,High,5,Sunday,55+
+204,70,Male,Atyrau,Accessories,Scarf,19000.0,1.0,0,3.2,2026-06-08,Bank Card,19000.0,0.0,19000.0,Medium,6,Monday,55+
+205,24,Male,Karaganda,Footwear,Sneakers,50000.0,2.0,10,4.0,2026-05-15,Bank Card,100000.0,10000.0,90000.0,High,5,Friday,18-24
+206,67,Male,Atyrau,Clothing,Shirt,32000.0,3.0,0,3.0,2026-04-06,Kaspi QR,96000.0,0.0,96000.0,High,4,Monday,55+
+207,24,Male,Almaty,Clothing,T-shirt,27500.0,1.0,20,4.2,2026-04-23,Kaspi QR,27500.0,5500.0,22000.0,Medium,4,Thursday,18-24
+208,62,Male,Atyrau,Accessories,Gloves,45500.0,2.0,15,2.9,2026-07-10,Kaspi QR,91000.0,13650.0,77350.0,High,7,Friday,55+
+209,57,Male,Atyrau,Clothing,Skirt,19000.0,2.0,25,4.1,2026-04-03,Halyk QR,38000.0,9500.0,28500.0,Medium,4,Friday,55+
+210,55,Male,Aktobe,Footwear,Sandals,48500.0,4.0,0,3.2,2026-05-12,Halyk QR,194000.0,0.0,194000.0,High,5,Tuesday,55+
+211,45,Male,Karaganda,Outerwear,Jacket,11000.0,1.0,10,3.0,2026-03-05,Kaspi QR,11000.0,1100.0,9900.0,Low,3,Thursday,45-54
+212,69,Male,Karaganda,Clothing,Skirt,46000.0,2.0,5,4.2,2026-05-27,Kaspi QR,92000.0,4600.0,87400.0,High,5,Wednesday,55+
+213,67,Male,Shymkent,Accessories,Handbag,42000.0,1.0,0,4.2,2026-06-20,Halyk QR,42000.0,0.0,42000.0,High,6,Saturday,55+
+214,30,Male,Aktobe,Accessories,Handbag,46500.0,5.0,5,4.4,2026-06-13,Cash,232500.0,11625.0,220875.0,High,6,Saturday,25-34
+215,24,Male,Astana,Outerwear,Jacket,25000.0,2.0,15,4.2,2026-02-01,Kaspi QR,50000.0,7500.0,42500.0,High,2,Sunday,18-24
+216,62,Male,Atyrau,Accessories,Scarf,32000.0,2.0,25,2.8,2026-03-31,Cash,64000.0,16000.0,48000.0,High,3,Tuesday,55+
+217,43,Male,Atyrau,Clothing,Shorts,30500.0,3.0,15,3.7,2026-07-08,Cash,91500.0,13725.0,77775.0,High,7,Wednesday,35-44
+218,35,Male,Aktobe,Accessories,Sunglasses,24000.0,1.0,10,3.5,2026-07-04,Kaspi QR,24000.0,2400.0,21600.0,Medium,7,Saturday,35-44
+219,28,Male,Shymkent,Clothing,T-shirt,22500.0,3.0,5,2.9,2026-04-26,Kaspi QR,67500.0,3375.0,64125.0,High,4,Sunday,25-34
+220,32,Male,Almaty,Accessories,Belt,44000.0,2.0,15,3.0,2026-02-19,Bank Card,88000.0,13200.0,74800.0,High,2,Thursday,25-34
+221,39,Male,Aktobe,Footwear,Sneakers,28500.0,1.0,5,3.7,2026-04-16,Halyk QR,28500.0,1425.0,27075.0,Medium,4,Thursday,35-44
+222,28,Male,Almaty,Accessories,Hat,34000.0,2.0,5,4.4,2026-01-18,Halyk QR,68000.0,3400.0,64600.0,High,1,Sunday,25-34
+223,47,Male,Karaganda,Accessories,Gloves,47000.0,5.0,10,4.5,2026-07-06,Halyk QR,235000.0,23500.0,211500.0,High,7,Monday,45-54
+224,20,Male,Karaganda,Clothing,Pants,20500.0,4.0,10,4.8,2026-01-19,Kaspi QR,82000.0,8200.0,73800.0,High,1,Monday,18-24
+225,63,Male,Shymkent,Clothing,Socks,41500.0,2.0,20,2.9,2026-02-14,Halyk QR,83000.0,16600.0,66400.0,High,2,Saturday,55+
+226,25,Male,Atyrau,Outerwear,Jacket,11000.0,2.0,10,3.2,2026-02-02,Kaspi QR,22000.0,2200.0,19800.0,Medium,2,Monday,25-34
+227,29,Male,Karaganda,Footwear,Shoes,37000.0,4.0,5,3.3,2026-08-23,Halyk QR,148000.0,7400.0,140600.0,High,8,Sunday,25-34
+228,50,Male,Aktobe,Clothing,Jeans,45000.0,2.0,20,4.2,2026-02-27,Kaspi QR,90000.0,18000.0,72000.0,High,2,Friday,45-54
+229,18,Male,Atyrau,Clothing,Socks,39500.0,3.0,15,2.9,2026-06-19,Kaspi QR,118500.0,17775.0,100725.0,High,6,Friday,18-24
+230,70,Male,Almaty,Footwear,Sandals,14000.0,2.0,25,4.6,2026-04-10,Bank Card,28000.0,7000.0,21000.0,Medium,4,Friday,55+
+231,66,Male,Karaganda,Accessories,Scarf,44000.0,1.0,15,4.1,2026-08-25,Bank Card,44000.0,6600.0,37400.0,High,8,Tuesday,55+
+232,28,Male,Astana,Clothing,Blouse,13000.0,1.0,25,3.1,2026-07-20,Kaspi QR,13000.0,3250.0,9750.0,Low,7,Monday,25-34
+233,54,Male,Astana,Accessories,Jewelry,13500.0,4.0,15,4.2,2026-04-18,Halyk QR,54000.0,8100.0,45900.0,High,4,Saturday,45-54
+234,19,Male,Aktobe,Clothing,Sweater,41500.0,5.0,0,4.5,2026-07-31,Cash,207500.0,0.0,207500.0,High,7,Friday,18-24
+235,20,Male,Aktobe,Accessories,Gloves,19500.0,1.0,0,3.7,2026-04-07,Halyk QR,19500.0,0.0,19500.0,Medium,4,Tuesday,18-24
+236,43,Male,Aktobe,Accessories,Sunglasses,44500.0,2.0,15,3.7,2026-03-12,Kaspi QR,89000.0,13350.0,75650.0,High,3,Thursday,35-44
+237,38,Male,Atyrau,Outerwear,Coat,34000.0,3.0,0,3.4,2026-04-20,Bank Card,102000.0,0.0,102000.0,High,4,Monday,35-44
+238,50,Male,Aktobe,Clothing,Dress,45000.0,2.0,5,3.0,2026-03-29,Cash,90000.0,4500.0,85500.0,High,3,Sunday,45-54
+239,64,Male,Aktobe,Clothing,Skirt,17000.0,1.0,25,4.2,2026-06-09,Cash,17000.0,4250.0,12750.0,Medium,6,Tuesday,55+
+240,49,Male,Karaganda,Clothing,Pants,25500.0,1.0,20,2.9,2026-02-08,Halyk QR,25500.0,5100.0,20400.0,Medium,2,Sunday,45-54
+241,47,Male,Shymkent,Clothing,Sweater,22500.0,1.0,10,3.5,2026-07-02,Bank Card,22500.0,2250.0,20250.0,Medium,7,Thursday,45-54
+242,36,Male,Aktobe,Clothing,Hoodie,44000.0,1.0,5,4.1,2026-04-07,Bank Card,44000.0,2200.0,41800.0,High,4,Tuesday,35-44
+243,55,Male,Shymkent,Outerwear,Coat,42500.0,3.0,10,4.3,2026-01-30,Cash,127500.0,12750.0,114750.0,High,1,Friday,55+
+244,25,Male,Shymkent,Accessories,Jewelry,50000.0,2.0,25,2.8,2026-05-30,Cash,100000.0,25000.0,75000.0,High,5,Saturday,25-34
+245,53,Male,Shymkent,Accessories,Belt,21000.0,2.0,25,4.9,2026-05-11,Cash,42000.0,10500.0,31500.0,High,5,Monday,45-54
+246,49,Male,Karaganda,Footwear,Sandals,26500.0,1.0,25,3.3,2026-04-07,Kaspi QR,26500.0,6625.0,19875.0,Medium,4,Tuesday,45-54
+247,35,Male,Shymkent,Accessories,Sunglasses,43000.0,2.0,5,3.2,2026-02-05,Bank Card,86000.0,4300.0,81700.0,High,2,Thursday,35-44
+248,29,Male,Shymkent,Clothing,Sweater,33000.0,4.0,25,4.4,2026-03-24,Cash,132000.0,33000.0,99000.0,High,3,Tuesday,25-34
+249,47,Male,Almaty,Accessories,Belt,50000.0,1.0,5,4.8,2026-05-27,Bank Card,50000.0,2500.0,47500.0,High,5,Wednesday,45-54
+250,53,Male,Astana,Accessories,Handbag,23500.0,3.0,0,4.2,2026-02-28,Halyk QR,70500.0,0.0,70500.0,High,2,Saturday,45-54
+251,33,Male,Karaganda,Clothing,Skirt,12500.0,1.0,10,4.0,2026-02-15,Bank Card,12500.0,1250.0,11250.0,Medium,2,Sunday,25-34
+252,21,Male,Karaganda,Accessories,Handbag,25500.0,1.0,0,2.5,2026-02-06,Halyk QR,25500.0,0.0,25500.0,Medium,2,Friday,18-24
+253,32,Male,Atyrau,Clothing,Shorts,20500.0,1.0,5,3.9,2026-06-06,Bank Card,20500.0,1025.0,19475.0,Medium,6,Saturday,25-34
+254,52,Male,Aktobe,Footwear,Boots,36500.0,4.0,25,4.9,2026-08-25,Kaspi QR,146000.0,36500.0,109500.0,High,8,Tuesday,45-54
+255,67,Male,Aktobe,Accessories,Sunglasses,21000.0,1.0,10,3.5,2026-04-14,Kaspi QR,21000.0,2100.0,18900.0,Medium,4,Tuesday,55+
+256,43,Male,Astana,Accessories,Scarf,10000.0,4.0,20,4.2,2026-07-13,Halyk QR,40000.0,8000.0,32000.0,High,7,Monday,35-44
+257,58,Male,Karaganda,Accessories,Jewelry,15000.0,3.0,5,4.7,2026-08-11,Cash,45000.0,2250.0,42750.0,High,8,Tuesday,55+
+258,20,Male,Atyrau,Accessories,Handbag,26500.0,4.0,15,4.5,2026-05-27,Bank Card,106000.0,15900.0,90100.0,High,5,Wednesday,18-24
+259,61,Male,Astana,Accessories,Gloves,37000.0,3.0,0,2.8,2026-04-17,Cash,111000.0,0.0,111000.0,High,4,Friday,55+
+260,32,Male,Almaty,Clothing,Jeans,28500.0,1.0,15,2.9,2026-01-02,Halyk QR,28500.0,4275.0,24225.0,Medium,1,Friday,25-34
+261,38,Male,Astana,Accessories,Hat,28500.0,2.0,25,3.2,2026-05-03,Kaspi QR,57000.0,14250.0,42750.0,High,5,Sunday,35-44
+262,21,Male,Karaganda,Clothing,Jeans,38500.0,2.0,0,4.9,2026-07-22,Bank Card,77000.0,0.0,77000.0,High,7,Wednesday,18-24
+263,37,Male,Almaty,Clothing,Pants,20000.0,1.0,25,3.7,2026-03-15,Halyk QR,20000.0,5000.0,15000.0,Medium,3,Sunday,35-44
+264,27,Male,Shymkent,Clothing,Shorts,23000.0,2.0,20,4.3,2026-07-20,Cash,46000.0,9200.0,36800.0,High,7,Monday,25-34
+265,36,Male,Karaganda,Clothing,Pants,39000.0,3.0,15,3.9,2026-07-19,Bank Card,117000.0,17550.0,99450.0,High,7,Sunday,35-44
+266,32,Male,Astana,Accessories,Backpack,29500.0,2.0,20,3.2,2026-07-20,Bank Card,59000.0,11800.0,47200.0,High,7,Monday,25-34
+267,51,Male,Shymkent,Accessories,Jewelry,37500.0,1.0,5,3.1,2026-03-04,Halyk QR,37500.0,1875.0,35625.0,High,3,Wednesday,45-54
+268,64,Male,Karaganda,Clothing,Sweater,27000.0,5.0,20,3.9,2026-01-27,Bank Card,135000.0,27000.0,108000.0,High,1,Tuesday,55+
+269,68,Male,Almaty,Footwear,Shoes,21000.0,1.0,15,2.6,2026-02-22,Halyk QR,21000.0,3150.0,17850.0,Medium,2,Sunday,55+
+270,68,Male,Almaty,Clothing,Blouse,22000.0,2.0,10,3.3,2026-03-26,Bank Card,44000.0,4400.0,39600.0,High,3,Thursday,55+
+271,33,Male,Atyrau,Clothing,Jeans,26000.0,2.0,25,4.6,2026-08-19,Cash,52000.0,13000.0,39000.0,High,8,Wednesday,25-34
+272,65,Male,Karaganda,Accessories,Sunglasses,34500.0,3.0,25,4.6,2026-01-04,Cash,103500.0,25875.0,77625.0,High,1,Sunday,55+
+273,48,Male,Atyrau,Accessories,Jewelry,13000.0,5.0,20,4.4,2026-08-04,Kaspi QR,65000.0,13000.0,52000.0,High,8,Tuesday,45-54
+274,69,Male,Almaty,Outerwear,Coat,16500.0,2.0,25,4.2,2026-06-01,Cash,33000.0,8250.0,24750.0,Medium,6,Monday,55+
+275,59,Male,Aktobe,Accessories,Jewelry,16000.0,3.0,0,3.0,2026-06-26,Kaspi QR,48000.0,0.0,48000.0,High,6,Friday,55+
+276,48,Male,Aktobe,Accessories,Backpack,42500.0,2.0,25,4.0,2026-07-12,Halyk QR,85000.0,21250.0,63750.0,High,7,Sunday,45-54
+277,25,Male,Atyrau,Clothing,Skirt,15000.0,2.0,25,3.5,2026-03-30,Cash,30000.0,7500.0,22500.0,Medium,3,Monday,25-34
+278,29,Male,Atyrau,Clothing,Shirt,14500.0,1.0,20,3.0,2026-08-02,Kaspi QR,14500.0,2900.0,11600.0,Medium,8,Sunday,25-34
+279,57,Male,Karaganda,Clothing,Sweater,47500.0,2.0,5,3.7,2026-02-20,Halyk QR,95000.0,4750.0,90250.0,High,2,Friday,55+
+280,23,Male,Atyrau,Footwear,Sneakers,34500.0,2.0,25,4.0,2026-08-31,Bank Card,69000.0,17250.0,51750.0,High,8,Monday,18-24
+281,45,Male,Aktobe,Footwear,Sandals,34500.0,3.0,20,4.2,2026-05-30,Cash,103500.0,20700.0,82800.0,High,5,Saturday,45-54
+282,38,Male,Shymkent,Accessories,Belt,30500.0,2.0,0,2.5,2026-05-12,Bank Card,61000.0,0.0,61000.0,High,5,Tuesday,35-44
+283,21,Male,Almaty,Clothing,Skirt,47000.0,2.0,20,3.0,2026-04-07,Cash,94000.0,18800.0,75200.0,High,4,Tuesday,18-24
+284,32,Male,Astana,Clothing,Sweater,15000.0,3.0,20,3.2,2026-03-20,Bank Card,45000.0,9000.0,36000.0,High,3,Friday,25-34
+285,63,Male,Aktobe,Clothing,Skirt,22500.0,2.0,15,3.5,2026-03-31,Kaspi QR,45000.0,6750.0,38250.0,High,3,Tuesday,55+
+286,29,Male,Almaty,Accessories,Handbag,19500.0,4.0,5,4.8,2026-08-08,Halyk QR,78000.0,3900.0,74100.0,High,8,Saturday,25-34
+287,27,Male,Atyrau,Accessories,Jewelry,25500.0,2.0,5,2.6,2026-08-11,Bank Card,51000.0,2550.0,48450.0,High,8,Tuesday,25-34
+288,56,Male,Aktobe,Accessories,Scarf,18500.0,1.0,0,3.4,2026-02-08,Bank Card,18500.0,0.0,18500.0,Medium,2,Sunday,55+
+289,30,Male,Shymkent,Clothing,T-shirt,31000.0,4.0,0,3.7,2026-07-05,Bank Card,124000.0,0.0,124000.0,High,7,Sunday,25-34
+290,49,Male,Atyrau,Outerwear,Coat,42500.0,3.0,10,4.5,2026-08-09,Bank Card,127500.0,12750.0,114750.0,High,8,Sunday,45-54
+291,58,Male,Shymkent,Clothing,T-shirt,16500.0,1.0,5,3.7,2026-02-26,Halyk QR,16500.0,825.0,15675.0,Medium,2,Thursday,55+
+292,57,Male,Astana,Clothing,Dress,13000.0,2.0,15,3.3,2026-06-06,Cash,26000.0,3900.0,22100.0,Medium,6,Saturday,55+
+293,60,Male,Aktobe,Footwear,Shoes,49500.0,2.0,15,4.7,2026-03-02,Halyk QR,99000.0,14850.0,84150.0,High,3,Monday,55+
+294,69,Male,Shymkent,Accessories,Handbag,19500.0,1.0,25,2.7,2026-03-03,Halyk QR,19500.0,4875.0,14625.0,Medium,3,Tuesday,55+
+295,70,Male,Astana,Clothing,Skirt,10000.0,2.0,10,4.6,2026-01-13,Halyk QR,20000.0,2000.0,18000.0,Medium,1,Tuesday,55+
+296,53,Male,Astana,Accessories,Sunglasses,21000.0,2.0,10,2.7,2026-05-01,Bank Card,42000.0,4200.0,37800.0,High,5,Friday,45-54
+297,25,Male,Atyrau,Footwear,Sandals,37000.0,1.0,25,4.8,2026-07-13,Bank Card,37000.0,9250.0,27750.0,Medium,7,Monday,25-34
+298,48,Male,Almaty,Footwear,Shoes,13000.0,4.0,25,4.4,2026-06-01,Cash,52000.0,13000.0,39000.0,High,6,Monday,45-54
+299,69,Male,Shymkent,Clothing,T-shirt,26500.0,1.0,25,4.0,2026-04-10,Cash,26500.0,6625.0,19875.0,Medium,4,Friday,55+
+300,25,Male,Atyrau,Footwear,Sneakers,40000.0,1.0,20,3.2,2026-03-27,Halyk QR,40000.0,8000.0,32000.0,High,3,Friday,25-34
+301,29,Male,Aktobe,Accessories,Hat,49000.0,3.0,20,4.4,2026-04-21,Cash,147000.0,29400.0,117600.0,High,4,Tuesday,25-34
+302,46,Male,Aktobe,Clothing,Skirt,47500.0,2.0,25,3.8,2026-08-14,Kaspi QR,95000.0,23750.0,71250.0,High,8,Friday,45-54
+303,37,Male,Karaganda,Clothing,Sweater,22000.0,1.0,20,3.6,2026-08-16,Bank Card,22000.0,4400.0,17600.0,Medium,8,Sunday,35-44
+304,20,Male,Aktobe,Footwear,Sandals,30000.0,4.0,20,3.3,2026-01-24,Halyk QR,120000.0,24000.0,96000.0,High,1,Saturday,18-24
+305,40,Male,Aktobe,Clothing,Dress,42000.0,2.0,15,3.4,2026-04-28,Bank Card,84000.0,12600.0,71400.0,High,4,Tuesday,35-44
+306,60,Male,Karaganda,Clothing,Sweater,29500.0,1.0,5,3.5,2026-02-28,Bank Card,29500.0,1475.0,28025.0,Medium,2,Saturday,55+
+307,26,Male,Karaganda,Outerwear,Jacket,24500.0,2.0,5,3.6,2026-05-31,Bank Card,49000.0,2450.0,46550.0,High,5,Sunday,25-34
+308,29,Male,Aktobe,Accessories,Gloves,16000.0,2.0,10,3.2,2026-08-20,Cash,32000.0,3200.0,28800.0,Medium,8,Thursday,25-34
+309,66,Male,Shymkent,Accessories,Handbag,14500.0,1.0,0,3.7,2026-04-24,Kaspi QR,14500.0,0.0,14500.0,Medium,4,Friday,55+
+310,66,Male,Aktobe,Clothing,Dress,11000.0,3.0,5,4.5,2026-05-03,Cash,33000.0,1650.0,31350.0,High,5,Sunday,55+
+311,56,Male,Astana,Clothing,Pants,42500.0,1.0,20,4.6,2026-03-05,Bank Card,42500.0,8500.0,34000.0,High,3,Thursday,55+
+312,69,Male,Astana,Clothing,Jeans,26000.0,1.0,5,4.1,2026-03-27,Halyk QR,26000.0,1300.0,24700.0,Medium,3,Friday,55+
+313,38,Male,Astana,Clothing,Pants,44500.0,2.0,10,3.4,2026-06-13,Kaspi QR,89000.0,8900.0,80100.0,High,6,Saturday,35-44
+314,42,Male,Atyrau,Clothing,Dress,38500.0,1.0,10,3.7,2026-07-29,Cash,38500.0,3850.0,34650.0,High,7,Wednesday,35-44
+315,30,Male,Aktobe,Clothing,Pants,12000.0,1.0,5,3.3,2026-08-29,Bank Card,12000.0,600.0,11400.0,Medium,8,Saturday,25-34
+316,66,Male,Karaganda,Accessories,Jewelry,12000.0,1.0,15,4.5,2026-04-23,Cash,12000.0,1800.0,10200.0,Medium,4,Thursday,55+
+317,36,Male,Shymkent,Accessories,Handbag,11000.0,3.0,25,3.3,2026-03-13,Kaspi QR,33000.0,8250.0,24750.0,Medium,3,Friday,35-44
+318,58,Male,Astana,Clothing,Sweater,41000.0,2.0,25,4.3,2026-06-17,Halyk QR,82000.0,20500.0,61500.0,High,6,Wednesday,55+
+319,45,Male,Atyrau,Accessories,Backpack,33500.0,5.0,20,2.5,2026-05-22,Kaspi QR,167500.0,33500.0,134000.0,High,5,Friday,45-54
+320,47,Male,Astana,Clothing,Shorts,37000.0,2.0,20,2.6,2026-01-25,Bank Card,74000.0,14800.0,59200.0,High,1,Sunday,45-54
+321,66,Male,Karaganda,Accessories,Jewelry,36000.0,2.0,5,4.9,2026-01-03,Halyk QR,72000.0,3600.0,68400.0,High,1,Saturday,55+
+322,41,Male,Almaty,Footwear,Sneakers,18000.0,1.0,5,4.7,2026-04-17,Halyk QR,18000.0,900.0,17100.0,Medium,4,Friday,35-44
+323,41,Male,Astana,Accessories,Belt,47500.0,1.0,15,3.0,2026-08-26,Bank Card,47500.0,7125.0,40375.0,High,8,Wednesday,35-44
+324,66,Male,Karaganda,Clothing,Hoodie,39000.0,2.0,20,3.5,2026-04-09,Halyk QR,78000.0,15600.0,62400.0,High,4,Thursday,55+
+325,37,Male,Karaganda,Clothing,Shirt,41000.0,2.0,0,4.8,2026-04-07,Bank Card,82000.0,0.0,82000.0,High,4,Tuesday,35-44
+326,70,Male,Shymkent,Clothing,Pants,35000.0,1.0,20,4.3,2026-06-08,Bank Card,35000.0,7000.0,28000.0,Medium,6,Monday,55+
+327,62,Male,Karaganda,Accessories,Scarf,20500.0,3.0,0,3.2,2026-01-15,Cash,61500.0,0.0,61500.0,High,1,Thursday,55+
+328,61,Male,Aktobe,Outerwear,Coat,21000.0,1.0,25,3.1,2026-01-24,Halyk QR,21000.0,5250.0,15750.0,Medium,1,Saturday,55+
+329,48,Male,Astana,Outerwear,Coat,25000.0,4.0,10,2.8,2026-08-16,Kaspi QR,100000.0,10000.0,90000.0,High,8,Sunday,45-54
+330,70,Male,Astana,Clothing,Socks,15500.0,1.0,25,2.9,2026-04-02,Kaspi QR,15500.0,3875.0,11625.0,Medium,4,Thursday,55+
+331,46,Male,Astana,Clothing,Sweater,25500.0,2.0,15,3.7,2026-04-27,Bank Card,51000.0,7650.0,43350.0,High,4,Monday,45-54
+332,31,Male,Shymkent,Clothing,Shirt,49000.0,2.0,15,3.3,2026-05-12,Halyk QR,98000.0,14700.0,83300.0,High,5,Tuesday,25-34
+333,19,Male,Shymkent,Clothing,Shirt,43000.0,3.0,15,2.8,2026-03-02,Halyk QR,129000.0,19350.0,109650.0,High,3,Monday,18-24
+334,39,Male,Shymkent,Clothing,Sweater,32000.0,1.0,25,4.5,2026-02-10,Halyk QR,32000.0,8000.0,24000.0,Medium,2,Tuesday,35-44
+335,41,Male,Shymkent,Clothing,Blouse,23000.0,1.0,20,2.6,2026-02-14,Kaspi QR,23000.0,4600.0,18400.0,Medium,2,Saturday,35-44
+336,20,Male,Karaganda,Clothing,Sweater,42500.0,3.0,15,3.7,2026-03-20,Halyk QR,127500.0,19125.0,108375.0,High,3,Friday,18-24
+337,36,Male,Astana,Accessories,Hat,40500.0,3.0,25,4.4,2026-05-03,Cash,121500.0,30375.0,91125.0,High,5,Sunday,35-44
+338,32,Male,Atyrau,Clothing,Sweater,29500.0,1.0,5,4.3,2026-06-30,Halyk QR,29500.0,1475.0,28025.0,Medium,6,Tuesday,25-34
+339,69,Male,Karaganda,Clothing,Hoodie,39500.0,4.0,15,3.5,2026-02-15,Kaspi QR,158000.0,23700.0,134300.0,High,2,Sunday,55+
+340,40,Male,Shymkent,Clothing,Shorts,16500.0,1.0,20,3.8,2026-07-30,Cash,16500.0,3300.0,13200.0,Medium,7,Thursday,35-44
+341,40,Male,Karaganda,Clothing,Shorts,23500.0,5.0,15,3.5,2026-04-06,Kaspi QR,117500.0,17625.0,99875.0,High,4,Monday,35-44
+342,20,Male,Karaganda,Accessories,Hat,10000.0,2.0,0,4.6,2026-03-23,Kaspi QR,20000.0,0.0,20000.0,Medium,3,Monday,18-24
+343,64,Male,Almaty,Outerwear,Coat,18000.0,3.0,15,2.6,2026-05-26,Cash,54000.0,8100.0,45900.0,High,5,Tuesday,55+
+344,27,Male,Almaty,Footwear,Sandals,19500.0,1.0,0,4.4,2026-02-06,Bank Card,19500.0,0.0,19500.0,Medium,2,Friday,25-34
+345,24,Male,Shymkent,Clothing,Skirt,35500.0,1.0,5,4.0,2026-03-24,Bank Card,35500.0,1775.0,33725.0,High,3,Tuesday,18-24
+346,48,Male,Aktobe,Footwear,Shoes,29500.0,2.0,0,4.4,2026-05-14,Cash,59000.0,0.0,59000.0,High,5,Thursday,45-54
+347,49,Male,Atyrau,Clothing,Jeans,25000.0,3.0,20,4.7,2026-07-05,Halyk QR,75000.0,15000.0,60000.0,High,7,Sunday,45-54
+348,36,Male,Karaganda,Footwear,Sandals,20500.0,1.0,5,3.9,2026-04-12,Bank Card,20500.0,1025.0,19475.0,Medium,4,Sunday,35-44
+349,56,Male,Atyrau,Clothing,Blouse,29500.0,3.0,10,2.7,2026-02-07,Bank Card,88500.0,8850.0,79650.0,High,2,Saturday,55+
+350,37,Male,Aktobe,Accessories,Hat,43500.0,1.0,0,3.7,2026-08-17,Cash,43500.0,0.0,43500.0,High,8,Monday,35-44
+351,42,Male,Atyrau,Clothing,Sweater,34000.0,4.0,15,2.6,2026-02-23,Bank Card,136000.0,20400.0,115600.0,High,2,Monday,35-44
+352,28,Male,Astana,Clothing,Skirt,45000.0,5.0,0,3.9,2026-04-06,Bank Card,225000.0,0.0,225000.0,High,4,Monday,25-34
+353,27,Male,Karaganda,Clothing,Jeans,35500.0,3.0,0,4.9,2026-08-21,Halyk QR,106500.0,0.0,106500.0,High,8,Friday,25-34
+354,63,Male,Astana,Footwear,Sneakers,32000.0,1.0,20,4.1,2026-07-09,Halyk QR,32000.0,6400.0,25600.0,Medium,7,Thursday,55+
+355,58,Male,Shymkent,Accessories,Jewelry,38000.0,3.0,5,3.0,2026-02-07,Cash,114000.0,5700.0,108300.0,High,2,Saturday,55+
+356,37,Male,Almaty,Accessories,Jewelry,21000.0,1.0,25,4.1,2026-01-04,Kaspi QR,21000.0,5250.0,15750.0,Medium,1,Sunday,35-44
+357,56,Male,Almaty,Clothing,Pants,40000.0,1.0,15,3.8,2026-01-04,Bank Card,40000.0,6000.0,34000.0,High,1,Sunday,55+
+358,18,Male,Atyrau,Accessories,Belt,28000.0,1.0,20,4.0,2026-03-02,Cash,28000.0,5600.0,22400.0,Medium,3,Monday,18-24
+359,48,Male,Shymkent,Accessories,Hat,12500.0,1.0,20,3.6,2026-03-20,Cash,12500.0,2500.0,10000.0,Medium,3,Friday,45-54
+360,31,Male,Shymkent,Footwear,Sneakers,37000.0,3.0,15,3.0,2026-03-03,Kaspi QR,111000.0,16650.0,94350.0,High,3,Tuesday,25-34
+361,51,Male,Aktobe,Clothing,Pants,15000.0,2.0,20,3.0,2026-05-26,Halyk QR,30000.0,6000.0,24000.0,Medium,5,Tuesday,45-54
+362,65,Male,Atyrau,Clothing,T-shirt,48000.0,1.0,10,2.6,2026-08-27,Cash,48000.0,4800.0,43200.0,High,8,Thursday,55+
+363,53,Male,Almaty,Footwear,Sneakers,32000.0,2.0,25,3.4,2026-05-08,Bank Card,64000.0,16000.0,48000.0,High,5,Friday,45-54
+364,55,Male,Almaty,Clothing,Shorts,44000.0,2.0,5,3.1,2026-06-01,Bank Card,88000.0,4400.0,83600.0,High,6,Monday,55+
+365,62,Male,Shymkent,Footwear,Shoes,44000.0,2.0,25,3.0,2026-08-16,Cash,88000.0,22000.0,66000.0,High,8,Sunday,55+
+366,55,Male,Almaty,Accessories,Gloves,44000.0,2.0,5,3.7,2026-05-13,Bank Card,88000.0,4400.0,83600.0,High,5,Wednesday,55+
+367,64,Male,Karaganda,Clothing,Socks,18000.0,2.0,5,3.5,2026-05-04,Cash,36000.0,1800.0,34200.0,High,5,Monday,55+
+368,52,Male,Shymkent,Clothing,Dress,20000.0,1.0,5,2.8,2026-05-04,Halyk QR,20000.0,1000.0,19000.0,Medium,5,Monday,45-54
+369,24,Male,Almaty,Accessories,Handbag,19500.0,1.0,15,4.5,2026-05-12,Kaspi QR,19500.0,2925.0,16575.0,Medium,5,Tuesday,18-24
+370,38,Male,Atyrau,Accessories,Belt,20000.0,1.0,15,3.3,2026-01-15,Bank Card,20000.0,3000.0,17000.0,Medium,1,Thursday,35-44
+371,59,Male,Shymkent,Accessories,Scarf,17000.0,2.0,25,3.4,2026-08-14,Bank Card,34000.0,8500.0,25500.0,Medium,8,Friday,55+
+372,27,Male,Astana,Footwear,Sneakers,41500.0,1.0,10,3.2,2026-02-09,Kaspi QR,41500.0,4150.0,37350.0,High,2,Monday,25-34
+373,24,Male,Aktobe,Clothing,Sweater,42500.0,2.0,15,3.7,2026-08-07,Bank Card,85000.0,12750.0,72250.0,High,8,Friday,18-24
+374,23,Male,Atyrau,Outerwear,Coat,13500.0,4.0,25,4.6,2026-03-21,Kaspi QR,54000.0,13500.0,40500.0,High,3,Saturday,18-24
+375,69,Male,Astana,Accessories,Jewelry,39000.0,5.0,15,5.0,2026-07-10,Bank Card,195000.0,29250.0,165750.0,High,7,Friday,55+
+376,59,Male,Aktobe,Accessories,Sunglasses,16000.0,3.0,10,4.4,2026-04-18,Cash,48000.0,4800.0,43200.0,High,4,Saturday,55+
+377,51,Male,Atyrau,Footwear,Shoes,25500.0,1.0,20,4.9,2026-07-26,Bank Card,25500.0,5100.0,20400.0,Medium,7,Sunday,45-54
+378,63,Male,Atyrau,Accessories,Scarf,16000.0,2.0,0,4.1,2026-02-08,Bank Card,32000.0,0.0,32000.0,High,2,Sunday,55+
+379,54,Male,Aktobe,Clothing,Dress,31000.0,2.0,10,4.9,2026-02-09,Kaspi QR,62000.0,6200.0,55800.0,High,2,Monday,45-54
+380,32,Male,Aktobe,Clothing,T-shirt,14500.0,2.0,20,4.7,2026-08-19,Halyk QR,29000.0,5800.0,23200.0,Medium,8,Wednesday,25-34
+381,39,Male,Almaty,Accessories,Backpack,34500.0,1.0,10,3.0,2026-04-16,Bank Card,34500.0,3450.0,31050.0,High,4,Thursday,35-44
+382,66,Male,Astana,Accessories,Jewelry,12500.0,3.0,10,3.4,2026-05-04,Halyk QR,37500.0,3750.0,33750.0,High,5,Monday,55+
+383,28,Male,Astana,Clothing,Jeans,38000.0,1.0,25,3.2,2026-03-12,Halyk QR,38000.0,9500.0,28500.0,Medium,3,Thursday,25-34
+384,50,Male,Atyrau,Accessories,Sunglasses,38500.0,2.0,15,2.9,2026-06-12,Bank Card,77000.0,11550.0,65450.0,High,6,Friday,45-54
+385,70,Male,Astana,Clothing,Sweater,16500.0,1.0,5,4.5,2026-02-24,Cash,16500.0,825.0,15675.0,Medium,2,Tuesday,55+
+386,67,Male,Shymkent,Clothing,Shorts,46500.0,2.0,5,2.7,2026-03-09,Bank Card,93000.0,4650.0,88350.0,High,3,Monday,55+
+387,64,Male,Karaganda,Accessories,Jewelry,19500.0,4.0,0,3.4,2026-01-25,Kaspi QR,78000.0,0.0,78000.0,High,1,Sunday,55+
+388,45,Male,Astana,Outerwear,Coat,46500.0,1.0,20,4.6,2026-08-11,Halyk QR,46500.0,9300.0,37200.0,High,8,Tuesday,45-54
+389,22,Male,Astana,Accessories,Handbag,41000.0,1.0,10,2.7,2026-01-10,Kaspi QR,41000.0,4100.0,36900.0,High,1,Saturday,18-24
+390,27,Male,Aktobe,Footwear,Boots,21000.0,3.0,20,4.2,2026-07-27,Kaspi QR,63000.0,12600.0,50400.0,High,7,Monday,25-34
+391,25,Male,Atyrau,Accessories,Gloves,35500.0,4.0,15,3.2,2026-08-20,Halyk QR,142000.0,21300.0,120700.0,High,8,Thursday,25-34
+392,37,Male,Shymkent,Clothing,Sweater,43000.0,1.0,0,4.8,2026-08-12,Halyk QR,43000.0,0.0,43000.0,High,8,Wednesday,35-44
+393,26,Male,Atyrau,Clothing,T-shirt,41000.0,1.0,0,3.3,2026-08-21,Cash,41000.0,0.0,41000.0,High,8,Friday,25-34
+394,33,Male,Almaty,Footwear,Shoes,32500.0,1.0,5,4.2,2026-03-10,Bank Card,32500.0,1625.0,30875.0,High,3,Tuesday,25-34
+395,43,Male,Astana,Accessories,Scarf,14500.0,4.0,25,4.8,2026-04-02,Kaspi QR,58000.0,14500.0,43500.0,High,4,Thursday,35-44
+396,37,Male,Astana,Footwear,Sneakers,32500.0,2.0,0,4.9,2026-07-18,Cash,65000.0,0.0,65000.0,High,7,Saturday,35-44
+397,46,Male,Almaty,Clothing,Dress,44000.0,2.0,25,3.9,2026-05-06,Kaspi QR,88000.0,22000.0,66000.0,High,5,Wednesday,45-54
+398,22,Male,Shymkent,Accessories,Belt,23000.0,3.0,20,3.0,2026-04-02,Halyk QR,69000.0,13800.0,55200.0,High,4,Thursday,18-24
+399,20,Male,Shymkent,Footwear,Boots,33500.0,1.0,0,4.6,2026-06-25,Halyk QR,33500.0,0.0,33500.0,High,6,Thursday,18-24
+400,60,Male,Aktobe,Accessories,Scarf,17500.0,4.0,10,3.5,2026-03-05,Bank Card,70000.0,7000.0,63000.0,High,3,Thursday,55+
+401,39,Male,Shymkent,Footwear,Boots,33000.0,1.0,5,4.8,2026-02-04,Bank Card,33000.0,1650.0,31350.0,High,2,Wednesday,35-44
+402,43,Male,Shymkent,Clothing,T-shirt,45500.0,1.0,15,4.8,2026-06-13,Cash,45500.0,6825.0,38675.0,High,6,Saturday,35-44
+403,31,Male,Almaty,Accessories,Backpack,39000.0,1.0,10,3.0,2026-06-29,Bank Card,39000.0,3900.0,35100.0,High,6,Monday,25-34
+404,19,Male,Atyrau,Footwear,Sneakers,22500.0,1.0,15,4.5,2026-08-20,Bank Card,22500.0,3375.0,19125.0,Medium,8,Thursday,18-24
+405,35,Male,Atyrau,Clothing,T-shirt,46500.0,4.0,10,4.8,2026-02-21,Cash,186000.0,18600.0,167400.0,High,2,Saturday,35-44
+406,41,Male,Atyrau,Clothing,Jeans,37000.0,4.0,0,3.8,2026-04-27,Cash,148000.0,0.0,148000.0,High,4,Monday,35-44
+407,52,Male,Karaganda,Accessories,Gloves,27500.0,1.0,0,4.6,2026-03-12,Halyk QR,27500.0,0.0,27500.0,Medium,3,Thursday,45-54
+408,45,Male,Astana,Clothing,Hoodie,38000.0,3.0,20,3.1,2026-03-26,Halyk QR,114000.0,22800.0,91200.0,High,3,Thursday,45-54
+409,34,Male,Almaty,Footwear,Sneakers,33000.0,4.0,20,3.4,2026-01-07,Bank Card,132000.0,26400.0,105600.0,High,1,Wednesday,25-34
+410,35,Male,Aktobe,Clothing,Shorts,25500.0,4.0,20,3.3,2026-03-30,Bank Card,102000.0,20400.0,81600.0,High,3,Monday,35-44
+411,29,Male,Shymkent,Clothing,Sweater,13000.0,3.0,0,3.7,2026-03-27,Bank Card,39000.0,0.0,39000.0,High,3,Friday,25-34
+412,59,Male,Astana,Clothing,Jeans,14500.0,1.0,0,2.8,2026-05-17,Kaspi QR,14500.0,0.0,14500.0,Medium,5,Sunday,55+
+413,24,Male,Almaty,Outerwear,Jacket,37000.0,4.0,15,3.1,2026-08-26,Cash,148000.0,22200.0,125800.0,High,8,Wednesday,18-24
+414,70,Male,Atyrau,Accessories,Jewelry,49500.0,3.0,10,4.6,2026-05-07,Bank Card,148500.0,14850.0,133650.0,High,5,Thursday,55+
+415,29,Male,Aktobe,Accessories,Backpack,44000.0,3.0,20,2.6,2026-02-27,Halyk QR,132000.0,26400.0,105600.0,High,2,Friday,25-34
+416,67,Male,Shymkent,Outerwear,Coat,15500.0,4.0,25,2.6,2026-01-12,Kaspi QR,62000.0,15500.0,46500.0,High,1,Monday,55+
+417,36,Male,Atyrau,Accessories,Belt,27500.0,1.0,15,3.8,2026-06-29,Bank Card,27500.0,4125.0,23375.0,Medium,6,Monday,35-44
+418,23,Male,Astana,Footwear,Sandals,40500.0,1.0,15,4.5,2026-02-23,Kaspi QR,40500.0,6075.0,34425.0,High,2,Monday,18-24
+419,18,Male,Atyrau,Clothing,Sweater,36500.0,4.0,25,3.0,2026-07-12,Kaspi QR,146000.0,36500.0,109500.0,High,7,Sunday,18-24
+420,53,Male,Almaty,Clothing,Shorts,45500.0,3.0,15,3.5,2026-03-20,Cash,136500.0,20475.0,116025.0,High,3,Friday,45-54
+421,32,Male,Astana,Clothing,Socks,27000.0,2.0,10,3.8,2026-03-02,Cash,54000.0,5400.0,48600.0,High,3,Monday,25-34
+422,38,Male,Karaganda,Clothing,Shirt,20000.0,1.0,0,3.5,2026-03-11,Cash,20000.0,0.0,20000.0,Medium,3,Wednesday,35-44
+423,47,Male,Atyrau,Clothing,Pants,29500.0,1.0,5,3.1,2026-04-07,Halyk QR,29500.0,1475.0,28025.0,Medium,4,Tuesday,45-54
+424,46,Male,Karaganda,Accessories,Scarf,13000.0,1.0,20,3.0,2026-04-07,Cash,13000.0,2600.0,10400.0,Medium,4,Tuesday,45-54
+425,66,Male,Aktobe,Clothing,Sweater,11500.0,5.0,5,4.3,2026-04-04,Kaspi QR,57500.0,2875.0,54625.0,High,4,Saturday,55+
+426,40,Male,Astana,Clothing,Jeans,43500.0,2.0,10,3.3,2026-03-27,Bank Card,87000.0,8700.0,78300.0,High,3,Friday,35-44
+427,43,Male,Atyrau,Clothing,Pants,35500.0,4.0,20,4.7,2026-06-03,Kaspi QR,142000.0,28400.0,113600.0,High,6,Wednesday,35-44
+428,58,Male,Astana,Accessories,Backpack,45500.0,2.0,15,4.5,2026-07-13,Kaspi QR,91000.0,13650.0,77350.0,High,7,Monday,55+
+429,21,Male,Shymkent,Outerwear,Coat,32000.0,5.0,5,2.9,2026-04-16,Cash,160000.0,8000.0,152000.0,High,4,Thursday,18-24
+430,42,Male,Atyrau,Footwear,Sandals,47000.0,1.0,15,4.1,2026-05-03,Kaspi QR,47000.0,7050.0,39950.0,High,5,Sunday,35-44
+431,24,Male,Atyrau,Clothing,Shirt,20000.0,2.0,10,3.5,2026-04-11,Bank Card,40000.0,4000.0,36000.0,High,4,Saturday,18-24
+432,43,Male,Atyrau,Accessories,Hat,38000.0,5.0,20,3.4,2026-05-31,Bank Card,190000.0,38000.0,152000.0,High,5,Sunday,35-44
+433,47,Male,Almaty,Clothing,Shirt,43000.0,3.0,5,3.3,2026-08-23,Halyk QR,129000.0,6450.0,122550.0,High,8,Sunday,45-54
+434,49,Male,Atyrau,Clothing,Skirt,46000.0,2.0,15,3.2,2026-02-11,Cash,92000.0,13800.0,78200.0,High,2,Wednesday,45-54
+435,50,Male,Shymkent,Footwear,Shoes,26000.0,3.0,20,4.0,2026-01-18,Cash,78000.0,15600.0,62400.0,High,1,Sunday,45-54
+436,51,Male,Atyrau,Outerwear,Coat,14000.0,1.0,0,3.6,2026-03-01,Halyk QR,14000.0,0.0,14000.0,Medium,3,Sunday,45-54
+437,40,Male,Astana,Clothing,Pants,23000.0,3.0,10,4.6,2026-04-28,Halyk QR,69000.0,6900.0,62100.0,High,4,Tuesday,35-44
+438,45,Male,Aktobe,Accessories,Jewelry,25000.0,1.0,0,2.6,2026-04-16,Kaspi QR,25000.0,0.0,25000.0,Medium,4,Thursday,45-54
+439,52,Male,Astana,Accessories,Belt,11500.0,1.0,20,4.3,2026-02-21,Kaspi QR,11500.0,2300.0,9200.0,Low,2,Saturday,45-54
+440,62,Male,Shymkent,Outerwear,Jacket,25000.0,2.0,0,3.4,2026-03-30,Kaspi QR,50000.0,0.0,50000.0,High,3,Monday,55+
+441,20,Male,Atyrau,Clothing,Shirt,44500.0,2.0,25,3.5,2026-07-19,Cash,89000.0,22250.0,66750.0,High,7,Sunday,18-24
+442,43,Male,Atyrau,Clothing,Hoodie,40500.0,1.0,25,4.2,2026-06-14,Bank Card,40500.0,10125.0,30375.0,High,6,Sunday,35-44
+443,29,Male,Atyrau,Accessories,Sunglasses,34500.0,1.0,15,3.5,2026-01-22,Kaspi QR,34500.0,5175.0,29325.0,Medium,1,Thursday,25-34
+444,22,Male,Almaty,Accessories,Sunglasses,33500.0,1.0,10,3.6,2026-06-04,Cash,33500.0,3350.0,30150.0,High,6,Thursday,18-24
+445,48,Male,Karaganda,Clothing,Dress,10000.0,3.0,15,4.3,2026-07-12,Halyk QR,30000.0,4500.0,25500.0,Medium,7,Sunday,45-54
+446,42,Male,Atyrau,Footwear,Boots,14500.0,1.0,20,4.9,2026-07-19,Bank Card,14500.0,2900.0,11600.0,Medium,7,Sunday,35-44
+447,19,Male,Astana,Clothing,Shirt,37000.0,1.0,15,4.1,2026-04-30,Bank Card,37000.0,5550.0,31450.0,High,4,Thursday,18-24
+448,60,Male,Karaganda,Clothing,Shorts,41000.0,1.0,10,3.6,2026-07-24,Bank Card,41000.0,4100.0,36900.0,High,7,Friday,55+
+449,32,Male,Astana,Accessories,Gloves,11500.0,2.0,0,3.4,2026-03-04,Halyk QR,23000.0,0.0,23000.0,Medium,3,Wednesday,25-34
+450,26,Male,Shymkent,Accessories,Jewelry,22500.0,3.0,20,2.9,2026-04-04,Kaspi QR,67500.0,13500.0,54000.0,High,4,Saturday,25-34
+451,25,Male,Aktobe,Footwear,Boots,10500.0,3.0,25,2.7,2026-04-25,Halyk QR,31500.0,7875.0,23625.0,Medium,4,Saturday,25-34
+452,66,Male,Shymkent,Accessories,Jewelry,15500.0,1.0,10,4.3,2026-01-27,Halyk QR,15500.0,1550.0,13950.0,Medium,1,Tuesday,55+
+453,45,Male,Shymkent,Clothing,Pants,22500.0,2.0,25,3.3,2026-03-14,Kaspi QR,45000.0,11250.0,33750.0,High,3,Saturday,45-54
+454,54,Male,Aktobe,Accessories,Jewelry,28000.0,2.0,15,2.8,2026-06-01,Bank Card,56000.0,8400.0,47600.0,High,6,Monday,45-54
+455,37,Male,Shymkent,Outerwear,Jacket,48500.0,4.0,25,3.2,2026-06-27,Cash,194000.0,48500.0,145500.0,High,6,Saturday,35-44
+456,54,Male,Almaty,Clothing,Blouse,50000.0,2.0,0,3.6,2026-06-22,Cash,100000.0,0.0,100000.0,High,6,Monday,45-54
+457,50,Male,Atyrau,Clothing,Blouse,48000.0,1.0,0,4.0,2026-05-26,Cash,48000.0,0.0,48000.0,High,5,Tuesday,45-54
+458,25,Male,Aktobe,Accessories,Gloves,49500.0,2.0,0,4.9,2026-05-01,Bank Card,99000.0,0.0,99000.0,High,5,Friday,25-34
+459,47,Male,Atyrau,Clothing,Shorts,45500.0,3.0,25,4.0,2026-02-07,Cash,136500.0,34125.0,102375.0,High,2,Saturday,45-54
+460,63,Male,Shymkent,Accessories,Hat,15000.0,2.0,5,3.8,2026-08-25,Kaspi QR,30000.0,1500.0,28500.0,Medium,8,Tuesday,55+
+461,64,Male,Aktobe,Footwear,Shoes,32500.0,1.0,0,3.7,2026-01-09,Halyk QR,32500.0,0.0,32500.0,High,1,Friday,55+
+462,18,Male,Almaty,Footwear,Boots,46500.0,1.0,0,3.9,2026-03-31,Kaspi QR,46500.0,0.0,46500.0,High,3,Tuesday,18-24
+463,59,Male,Almaty,Outerwear,Jacket,40500.0,5.0,10,3.3,2026-08-25,Kaspi QR,202500.0,20250.0,182250.0,High,8,Tuesday,55+
+464,37,Male,Almaty,Accessories,Jewelry,40500.0,2.0,15,2.7,2026-07-02,Kaspi QR,81000.0,12150.0,68850.0,High,7,Thursday,35-44
+465,23,Male,Karaganda,Accessories,Sunglasses,26000.0,4.0,15,4.7,2026-07-05,Bank Card,104000.0,15600.0,88400.0,High,7,Sunday,18-24
+466,54,Male,Karaganda,Clothing,Skirt,44000.0,4.0,10,2.8,2026-06-16,Kaspi QR,176000.0,17600.0,158400.0,High,6,Tuesday,45-54
+467,38,Male,Atyrau,Clothing,Jeans,12000.0,1.0,5,4.6,2026-01-12,Kaspi QR,12000.0,600.0,11400.0,Medium,1,Monday,35-44
+468,19,Male,Astana,Accessories,Backpack,25500.0,2.0,5,4.5,2026-03-04,Cash,51000.0,2550.0,48450.0,High,3,Wednesday,18-24
+469,34,Male,Karaganda,Accessories,Backpack,19000.0,2.0,20,5.0,2026-01-24,Cash,38000.0,7600.0,30400.0,High,1,Saturday,25-34
+470,21,Male,Shymkent,Clothing,Shorts,23000.0,1.0,20,4.1,2026-03-07,Halyk QR,23000.0,4600.0,18400.0,Medium,3,Saturday,18-24
+471,50,Male,Karaganda,Clothing,Dress,31500.0,1.0,5,4.6,2026-03-19,Kaspi QR,31500.0,1575.0,29925.0,Medium,3,Thursday,45-54
+472,55,Male,Atyrau,Accessories,Scarf,36000.0,1.0,20,4.9,2026-07-08,Cash,36000.0,7200.0,28800.0,Medium,7,Wednesday,55+
+473,20,Male,Karaganda,Clothing,Jeans,19500.0,1.0,15,3.9,2026-04-28,Bank Card,19500.0,2925.0,16575.0,Medium,4,Tuesday,18-24
+474,34,Male,Karaganda,Outerwear,Coat,21000.0,2.0,20,3.9,2026-03-29,Kaspi QR,42000.0,8400.0,33600.0,High,3,Sunday,25-34
+475,62,Male,Atyrau,Clothing,Sweater,38000.0,2.0,5,2.6,2026-02-13,Bank Card,76000.0,3800.0,72200.0,High,2,Friday,55+
+476,21,Male,Atyrau,Footwear,Sneakers,33000.0,3.0,15,2.7,2026-08-23,Kaspi QR,99000.0,14850.0,84150.0,High,8,Sunday,18-24
+477,21,Male,Aktobe,Accessories,Scarf,45000.0,2.0,0,3.5,2026-04-20,Bank Card,90000.0,0.0,90000.0,High,4,Monday,18-24
+478,42,Male,Almaty,Clothing,Sweater,28000.0,2.0,15,3.7,2026-06-01,Bank Card,56000.0,8400.0,47600.0,High,6,Monday,35-44
+479,35,Male,Atyrau,Accessories,Jewelry,21500.0,2.0,25,3.2,2026-07-17,Bank Card,43000.0,10750.0,32250.0,High,7,Friday,35-44
+480,39,Male,Shymkent,Accessories,Handbag,42000.0,4.0,0,3.3,2026-06-20,Bank Card,168000.0,0.0,168000.0,High,6,Saturday,35-44
+481,68,Male,Astana,Clothing,Hoodie,44000.0,1.0,15,4.8,2026-05-26,Kaspi QR,44000.0,6600.0,37400.0,High,5,Tuesday,55+
+482,46,Male,Aktobe,Accessories,Hat,44000.0,4.0,15,3.2,2026-06-25,Cash,176000.0,26400.0,149600.0,High,6,Thursday,45-54
+483,41,Male,Astana,Accessories,Belt,21000.0,2.0,10,2.5,2026-06-29,Kaspi QR,42000.0,4200.0,37800.0,High,6,Monday,35-44
+484,23,Male,Astana,Clothing,Hoodie,36500.0,1.0,15,3.9,2026-06-19,Bank Card,36500.0,5475.0,31025.0,High,6,Friday,18-24
+485,68,Male,Shymkent,Accessories,Hat,36500.0,2.0,0,4.7,2026-02-02,Cash,73000.0,0.0,73000.0,High,2,Monday,55+
+486,48,Male,Aktobe,Footwear,Shoes,22000.0,1.0,10,2.6,2026-07-03,Kaspi QR,22000.0,2200.0,19800.0,Medium,7,Friday,45-54
+487,38,Male,Aktobe,Footwear,Sandals,31500.0,2.0,0,2.8,2026-02-14,Halyk QR,63000.0,0.0,63000.0,High,2,Saturday,35-44
+488,41,Male,Atyrau,Outerwear,Jacket,34000.0,1.0,0,4.4,2026-08-23,Bank Card,34000.0,0.0,34000.0,High,8,Sunday,35-44
+489,58,Male,Atyrau,Clothing,Sweater,14500.0,1.0,20,4.6,2026-08-30,Cash,14500.0,2900.0,11600.0,Medium,8,Sunday,55+
+490,49,Male,Karaganda,Clothing,Socks,42500.0,1.0,5,3.2,2026-04-26,Halyk QR,42500.0,2125.0,40375.0,High,4,Sunday,45-54
+491,57,Male,Atyrau,Footwear,Sneakers,21000.0,5.0,25,4.2,2026-08-23,Kaspi QR,105000.0,26250.0,78750.0,High,8,Sunday,55+
+492,49,Male,Atyrau,Outerwear,Coat,34500.0,4.0,0,3.7,2026-07-28,Bank Card,138000.0,0.0,138000.0,High,7,Tuesday,45-54
+493,50,Male,Almaty,Clothing,Shirt,31000.0,2.0,20,3.9,2026-08-25,Bank Card,62000.0,12400.0,49600.0,High,8,Tuesday,45-54
+494,28,Male,Atyrau,Accessories,Backpack,24000.0,2.0,15,4.7,2026-08-05,Kaspi QR,48000.0,7200.0,40800.0,High,8,Wednesday,25-34
+495,38,Male,Aktobe,Footwear,Boots,34000.0,1.0,0,4.5,2026-05-20,Kaspi QR,34000.0,0.0,34000.0,High,5,Wednesday,35-44
+496,33,Male,Atyrau,Accessories,Handbag,18000.0,1.0,20,3.3,2026-04-05,Halyk QR,18000.0,3600.0,14400.0,Medium,4,Sunday,25-34
+497,30,Male,Atyrau,Clothing,Dress,31500.0,3.0,0,3.3,2026-08-09,Halyk QR,94500.0,0.0,94500.0,High,8,Sunday,25-34
+498,43,Male,Shymkent,Footwear,Sneakers,19500.0,2.0,0,4.6,2026-02-07,Bank Card,39000.0,0.0,39000.0,High,2,Saturday,35-44
+499,43,Male,Almaty,Footwear,Boots,39000.0,1.0,10,3.6,2026-05-17,Cash,39000.0,3900.0,35100.0,High,5,Sunday,35-44
+500,36,Male,Almaty,Footwear,Shoes,49500.0,2.0,25,4.8,2026-08-24,Halyk QR,99000.0,24750.0,74250.0,High,8,Monday,35-44
+501,36,Male,Aktobe,Clothing,T-shirt,15500.0,1.0,10,4.8,2026-01-06,Cash,15500.0,1550.0,13950.0,Medium,1,Tuesday,35-44
+502,64,Male,Atyrau,Footwear,Boots,22500.0,1.0,15,3.7,2026-08-22,Bank Card,22500.0,3375.0,19125.0,Medium,8,Saturday,55+
